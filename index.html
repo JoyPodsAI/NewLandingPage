@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JoyPods | Revenue-Generating Micro-Venues</title>
+    <style>
+        :root {
+            --orange: #FF5F00; /* Vibrant Neon Orange */
+            --purple: #BF00FF; /* Electric Purple */
+            --sunset-gradient: linear-gradient(135deg, #FF5F00 0%, #BF00FF 100%);
+            --dark-bg: #0D0D0D;
+            --text-light: #F2F2F2;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        header {
+            padding: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo-mark {
+            width: 40px;
+            height: 40px;
+            background: var(--sunset-gradient);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .logo-mark::after {
+            content: ';
+            width: 20px;
+            height: 20px;
+            background: var(--dark-bg);
+            border-radius: 50%;
+            border: 3px solid var(--orange);
+        }
+
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 800;
+            background: var(--sunset-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -1px;
+            text-transform: uppercase;
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            margin-left: 2rem;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.7;
+        }
+
+        .hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 1rem;
+            background: radial-gradient(circle at center, rgba(191, 0, 255, 0.15) 0%, transparent 70%);
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            letter-spacing: -2px;
+            max-width: 900px;
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            max-width: 800px;
+            margin-bottom: 3rem;
+            color: rgba(255, 255, 255, 0.8);
+            font-weight: 300;
+        }
+
+        .cta-button {
+            background: var(--sunset-gradient);
+            color: white;
+            padding: 1.2rem 3rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            box-shadow: 0 10px 30px rgba(255, 95, 0, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(255, 95, 0, 0.5);
+        }
+
+        .features {
+            padding: 8rem 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.02);
+            padding: 3.5rem;
+            border-radius: 32px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            border-color: var(--orange);
+            background: rgba(255, 255, 255, 0.04);
+            transform: translateY(-10px);
+        }
+
+        .feature-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1.2rem;
+            color: var(--orange);
+        }
+
+        .tech-stack {
+            padding: 8rem 2rem;
+            text-align: center;
+            background-color: #080808;
+        }
+
+        .tech-stack h2 {
+            font-size: 3rem;
+            margin-bottom: 2rem;
+            letter-spacing: -1px;
+        }
+
+        .tech-stack p {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 4rem;
+        }
+
+        .shx-badge {
+            display: inline-block;
+            background: rgba(191, 0, 255, 0.1);
+            padding: 0.8rem 2rem;
+            border-radius: 100px;
+            font-size: 1rem;
+            color: var(--purple);
+            font-weight: 800;
+            border: 2px solid rgba(191, 0, 255, 0.4);
+            letter-spacing: 2px;
+        }
+
+        footer {
+            padding: 5rem 2rem;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        .electric-sunset-text {
+            background: var(--sunset-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .tagline-accent {
+            color: var(--orange);
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- LOGO v4.0 candiate: artifactId 1570e299-c17a-418a-b3d4-f2b17a12c475 -->
+
+    <header>
+        <div class="logo-container">
+            <div class="logo-mark"></div>
+            <div class="logo-text">JOYPODS</div>
+        </div>
+        <nav>
+            <a href="#vision">The Concept</a>
+            <a href="#tech">The Rails</a>
+            <a href="#contact">Fleet Access</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Revenue-Generating <span class="electric-sunset-text">Micro-Venues</span> for Food & Beverage.</h1>
+        <p>Automated, modular food containers that function as <span class="tagline-accent">always-on</span>, autonomous dining ecosystems for the future of hospitality.</p>
+        <a href="mailto:partnerships@joypods.ai" class="cta-button">Deploy Your Fleet</a>
+    </section>
+
+    <section class="features" id="vision">
+        <div class="feature-card">
+            <h3>Modular Assets</h3>
+            <p>Our pods are high-fidelity, autonomous units designed for rapid deployment in high-traffic urban zones like Austin and Frisco.</p>
+        </div>
+        <div class="feature-card">
+            <h3>JoyOS Orchestration</h3>
+            <p>A full-stack DLT operating system managing inventory, mood-menus, and automated JoyGate delivery with zero friction.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Physical Nodes</h3>
+            <p>Every pod is a revenue-generating physical node in the Stronghold (SHX) network, settling merchant volume on-chain in real-time.</p>
+        </div>
+    </section>
+
+    <section class="tech-stack" id="tech">
+        <h2>Always-On. Automated. DLT-Native.</h2>
+        <p>Building the world's first autonomous restaurant network on Stronghold (SHX) rails.</p>
+        <div class="shx-badge">POWERED BY SHX</div>
+    </section>
+
+    <footer>
+        &copy; 2026 JoyPods. Revenue-Generating Autonomous Infrastructure. <br>
+        <span class="electric-sunset-text">Electric Sunset | Austin | Frisco</span>
+    </footer>
+
+</body>
+</html>
